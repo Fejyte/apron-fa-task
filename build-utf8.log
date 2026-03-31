@@ -1,0 +1,95 @@
+﻿
+> apron-fa-task@0.1.0 build
+> next build
+
+Ôû▓ Next.js 16.2.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+node.exe : 
+At C:\Program Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], Remot 
+   eException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+thread 'tokio-runtime-worker' (43048) panicked at C:\Users\Admin
+istrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hy
+per-util-0.1.17\src\client\legacy\client.rs:564:33:
+http2 feature is not enabled
+note: run with `RUST_BACKTRACE=1` environment variable to 
+display a backtrace
+Turbopack build encountered 1 warnings:
+[next]/internal/font/google/geist_a71539c9.module.css
+Error while requesting resource
+There was an issue establishing a connection while requesting ht
+tps://fonts.googleapis.com/css2?family=Geist:wght@100..900&displ
+ay=swap
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+
+
+> Build error occurred
+Error: Turbopack build failed with 2 errors:
+[next]/internal/font/google/geist_mono_8d43a2aa.js:1:1
+Module not found: Can't resolve '@vercel/turbopack-next/internal
+/font/google/cssmodule.module.css'
+[31m[1m>[0m [90m1 |[0m ...[32m2path%22:%22layout.tsx%22,%2
+2import%22:%22Geist_Mono%22,%22arguments%22:[{%22variable%22...
+[0m
+  [90m  |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m2 |[0m ...
+  [90m3 |[0m ...
+  [90m4 |[0m ...
+
+http2 feature is not enabled
+
+Debug info:
+- Execution of <ModuleAssetContext as 
+AssetContext>::resolve_asset failed
+- Execution of resolve failed
+- Execution of resolve_internal failed
+- Execution of 
+NextFontGoogleCssModuleReplacer::import_map_result failed
+- Execution of FetchClientConfig::fetch failed
+- http2 feature is not enabled
+Error while looking up import map: http2 feature is not enabled
+
+Debug info:
+- Execution of 
+NextFontGoogleCssModuleReplacer::import_map_result failed
+- Execution of FetchClientConfig::fetch failed
+- http2 feature is not enabled
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_mono_8d43a2aa.js
+    ./src/app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[next]/internal/font/google/geist_a71539c9.module.css
+next/font: error:
+Failed to fetch `Geist` from Google Fonts.
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/geist_a71539c9.module.css
+    [next]/internal/font/google/geist_a71539c9.js
+    ./src/app/layout.tsx
+
+
+    at <unknown> 
+([next]/internal/font/google/geist_mono_8d43a2aa.js:1:1)
+    at <unknown> (http2 feature is not enabled)
+    at <unknown> 
+(https://nextjs.org/docs/messages/module-not-found)

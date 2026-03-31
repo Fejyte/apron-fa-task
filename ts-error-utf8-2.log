@@ -1,0 +1,4 @@
+﻿src/app/onboarding/steps/ResidentialAddress.tsx(31,63): error TS2339: Property 'line1' does not exist on type 'Address'.
+src/app/onboarding/steps/ResidentialAddress.tsx(32,63): error TS2339: Property 'line2' does not exist on type 'Address'.
+src/app/onboarding/steps/ResidentialAddress.tsx(35,67): error TS2339: Property 'country' does not exist on type 'Address'.
+src/app/onboarding/steps/ResidentialAddress.tsx(68,29): error TS2353: Object literal may only specify known properties, and 'line1' does not exist in type 'Address'.
